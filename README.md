@@ -35,10 +35,6 @@ module demux1to2 (
  assign Y1 = S & D;
 endmodule
 ```
-<img width="1920" height="1080" alt="digital exp4" src="https://github.com/user-attachments/assets/7dd7778e-9bd4-48db-817c-bbf89bbfe1db" />
-<img width="1920" height="1080" alt="digital exp4" src="https://github.com/user-attachments/assets/df51b250-5fa3-455e-bd63-725b6f0831a6" />
-<img width="1920" height="1080" alt="digital exp4" src="https://github.com/user-attachments/assets/10420b4a-e2f0-4b5b-be81-76e91f287601" />
-<img width="1920" height="1080" alt="digital exp4" src="https://github.com/user-attachments/assets/402b43e6-2c12-4266-b5b9-c45f4dd1b5f2" />
 
 
 ## **Testbench Program
